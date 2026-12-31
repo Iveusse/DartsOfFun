@@ -262,6 +262,7 @@ button.ghost { background: transparent; color: var(--text); border: 1px solid rg
 #screen .sub { margin: 0 0 18px; text-align: center; color: var(--muted); }
 .coins { text-align: center; font-weight: 800; color: var(--gold); margin-bottom: 14px; }
 .menu-btn { display: block; width: 100%; margin: 10px 0; padding: 16px; font-size: 1.1rem; }
+.others { display: block; padding: 14px; text-align: center; font-weight: 700; color: var(--gold); }
 .row { display: flex; gap: 8px; flex-wrap: wrap; }
 .chip {
   padding: 10px 14px;

@@ -46,6 +46,7 @@ export function showMenu() {
     <button class="menu-btn" data-act="story">Mode histoire</button>
     <button class="menu-btn ghost" data-act="quick">Partie rapide</button>
     <button class="menu-btn ghost" data-act="shop">Boutique</button>
+    <a class="others" href="https://iveusse.github.io/quiz-de-la-muerte/jeux/?de=darts" target="_blank" rel="noopener">Mes autres jeux</a>
   `);
 }
 
